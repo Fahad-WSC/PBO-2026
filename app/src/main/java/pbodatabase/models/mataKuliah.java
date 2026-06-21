@@ -1,4 +1,5 @@
-package pbo;
+package pbodatabase.models;
+
 public class mataKuliah {
     public String kode;
     public String nama;
@@ -8,11 +9,5 @@ public class mataKuliah {
         this.kode = kode;
         this.nama = nama;
         this.status = status;
-    }
-
-    public void print() {
-        System.out.println("Kode: " + kode);
-        System.out.println("Nama: " + nama);
-        System.out.println("Status: " + (status ? "Aktif" : "Tidak Aktif"));
     }
 }
