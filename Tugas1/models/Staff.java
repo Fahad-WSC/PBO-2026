@@ -1,6 +1,6 @@
 package models;
 
-public class Staff extends Karyawan {
+public class Staff extends Karyawan implements Tunjangan {
     public double gajiPokok;
 
     public Staff(String nama, String email, String password, String status, String nik, double gajiPokok) {
@@ -10,6 +10,11 @@ public class Staff extends Karyawan {
 
     @Override
     public double hitungGaji() {
-        return gajiPokok;
+        return gajiPokok + hitungTunjangan();
+    }
+
+    @Override
+    public double hitungTunjangan() {
+        return 500000;
     }
 }

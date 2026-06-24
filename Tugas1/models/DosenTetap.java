@@ -1,6 +1,6 @@
 package models;
 
-public class DosenTetap extends Karyawan {
+public class DosenTetap extends Karyawan implements Tunjangan {
     public double gajiPokok;
     public double honorPerSKS;
     public int totalSKSYangDiajar;
@@ -14,6 +14,11 @@ public class DosenTetap extends Karyawan {
 
     @Override
     public double hitungGaji() {
-        return gajiPokok + (totalSKSYangDiajar * honorPerSKS);
+        return gajiPokok + (totalSKSYangDiajar * honorPerSKS) + hitungTunjangan();
+    }
+
+    @Override
+    public double hitungTunjangan() {
+        return gajiPokok * PERSEN_TUNJANGAN_DOSEN; 
     }
 }

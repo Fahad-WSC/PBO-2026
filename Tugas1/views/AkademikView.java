@@ -19,7 +19,7 @@ public class AkademikView {
 
     public int tampilkanSubMenuKaryawan() {
         System.out.println("\n--- SUB MENU KARYAWAN ---");
-        System.out.println("1. Tampilkan Karyawan\n2. Tambah Karyawan\n3. Edit Karyawan\n4. Delete Karyawan\n5. Hitung Gaji");
+        System.out.println("1. Tampilkan Karyawan\n2. Tambah Karyawan\n3. Edit Karyawan\n4. Delete Karyawan\n5. Hitung Gaji + Tunjangan");
         System.out.print("Pilih Opsi: ");
         return scan.nextInt();
     }
